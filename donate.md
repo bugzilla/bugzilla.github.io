@@ -12,7 +12,7 @@ addons:
 monthly_goal: 113
 monthly_balance: 113
 devfund_goal: 4000
-devfund_balance: 159
+devfund_balance: 169
 general_balance: 0
 b52rel_goal: 2000
 b52rel_balance: 2000
