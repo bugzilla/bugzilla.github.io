@@ -6,6 +6,8 @@ categories:
 - Development
 comments:
   enabled: true
+  mastodon: https://techhub.social/@bugzilla/117696894993780796
+  bluesky: https://bsky.app/profile/bugzilla.org/post/3n3fxjnpotk2i
 ---
 [Linus Torvalds recently gave an interview](https://www.thestack.technology/ai-coding-gateway-drug-linus-torvalds/) at the Open Source Summit, organized by the Linux Foundation in Prague, Czechia, in which he talked about the reality of AI in code these days. One of the key takeaways was the amount of stress it causes to open source developers because of a seemingly endless barrage of security bugs being reported by AI discovery. In a way this is a good thing because it means these issues are actually getting found and fixed. On the other hand, developers now feel like they're getting buried trying to keep up.
 
