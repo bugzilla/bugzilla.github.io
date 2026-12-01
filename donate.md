@@ -17,7 +17,7 @@ general_balance: 0
 b52rel_goal: 2500
 b52rel_balance: 2500
 b6rel_goal: 4000
-b6rel_balance: 3718
+b6rel_balance: 3897
 last_update: "2026/12/01"
 ---
 
