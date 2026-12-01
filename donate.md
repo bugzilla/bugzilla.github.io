@@ -14,8 +14,8 @@ monthly_balance: 113
 devfund_goal: 4000
 devfund_balance: 195
 general_balance: 0
-b52rel_goal: 2000
-b52rel_balance: 2000
+b52rel_goal: 2500
+b52rel_balance: 2500
 b6rel_goal: 4000
 b6rel_balance: 3718
 last_update: "2026/12/01"
@@ -99,7 +99,7 @@ money collects to be worth funding a project, we'll have someone work on it.</p>
 <p>Current projects we want to fund:</p>
 
 <div class="fundwrapper">
-<p>Fund a developer for 40 hours to work on release blockers for Bugzilla 5.2.1, 5.0.4.2, and 5.9.2</p>
+<p>Fund a developer for 50 hours to work on release blockers for Bugzilla 5.2.1, 5.0.4.2, and 5.9.2</p>
 <div class="fundprogress">
 <div><span class="fundprogressbar_current">${{ page.b52rel_balance }}</span><br>raised</div>
 <div class="fundprogressbar_wrap">
