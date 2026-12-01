@@ -12,13 +12,13 @@ addons:
 monthly_goal: 113
 monthly_balance: 113
 devfund_goal: 4000
-devfund_balance: 174
+devfund_balance: 195
 general_balance: 0
 b52rel_goal: 2000
 b52rel_balance: 2000
 b6rel_goal: 4000
 b6rel_balance: 3718
-last_update: "2026/11/28"
+last_update: "2026/12/01"
 ---
 
 <h2>Why your $10 matters this month</h2>
