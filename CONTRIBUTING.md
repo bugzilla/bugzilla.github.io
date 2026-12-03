@@ -120,6 +120,7 @@ bugs:
 - summary: |-
     A short summary
   class: Type of a security vulnerability
+  cvss: 7.5 # Optional CVSS score; omit this line if unknown
   affected: Bugzilla x.x.x, y.y.y and zzz
   fixed-in: x.x.x+1, y.y.y+1 and zzz+1
   description: |-

@@ -52,6 +52,8 @@ Vulnerability Details
 {% endif -%}
 {% if bug.severity %}Severity:    {{ bug.severity }}
 {% endif -%}
+{% if bug.cvss and bug.cvss != empty %}CVSS:        {{ bug.cvss }}
+{% endif -%}
 {% if bug.cwe %}CWE:         {{ bug.cwe | replace: newline, linespace }}
 {% endif -%}
 {% if bug.affected %}Affected:    {{ bug.affected | replace: newline, linespace }}
