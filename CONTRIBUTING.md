@@ -120,7 +120,10 @@ bugs:
 - summary: |-
     A short summary
   class: Type of a security vulnerability
-  cvss: 7.5 # Optional CVSS score; omit this line if unknown
+  cvss4: # Optional; each score must have its CVSS 4.0 base vector
+    - score: 8.7
+      vector: "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+      label: Affected version or component # Optional; distinguish multiple scores
   affected: Bugzilla x.x.x, y.y.y and zzz
   fixed-in: x.x.x+1, y.y.y+1 and zzz+1
   description: |-

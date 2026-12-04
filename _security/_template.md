@@ -7,6 +7,10 @@ bugs:
     A short summary
   class: Type of a security vulnerability
   severity: Medium
+  # cvss4: # Optional CVSS 4.0 base scores; each requires its vector
+  #   - score: 8.7
+  #     vector: "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+  #     label: Affected version or component # Optional
   cwe: "CWE-xxx: Human-readable CWE name"
   affected: Bugzilla x.x.x, y.y.y and zzz
   fixed-in: x.x.x+1, y.y.y+1 and zzz+1

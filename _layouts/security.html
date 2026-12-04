@@ -47,13 +47,17 @@ possible.
 
 Vulnerability Details
 =====================
+{%- assign has_cvss4 = false %}
 {% for bug in page.bugs %}
 {% if bug.class %}Class:       {{ bug.class }}
 {% endif -%}
 {% if bug.severity %}Severity:    {{ bug.severity }}
 {% endif -%}
-{% if bug.cvss and bug.cvss != empty %}CVSS:        {{ bug.cvss }}
-{% endif -%}
+{% for cvss in bug.cvss4 -%}
+{% assign has_cvss4 = true -%}
+CVSS 4.0-B:  {{ cvss.score }}{% if cvss.label %} ({{ cvss.label }}){% endif %}
+CVSS vector: {{ cvss.vector }}
+{% endfor -%}
 {% if bug.cwe %}CWE:         {{ bug.cwe | replace: newline, linespace }}
 {% endif -%}
 {% if bug.affected %}Affected:    {{ bug.affected | replace: newline, linespace }}
@@ -74,6 +78,10 @@ Vulnerability Details
 {% if bug.cve %}CVE Number:  {{ bug.cve }}
 {% endif %}
 {% endfor %}
+{% if has_cvss4 -%}
+CVSS is owned by FIRST.Org, Inc. and used by permission.
+
+{% endif -%}
 Vulnerability Solutions
 =======================
 
