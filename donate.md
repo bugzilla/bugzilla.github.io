@@ -14,11 +14,14 @@ monthly_balance: 113
 devfund_goal: 4000
 devfund_balance: 195
 general_balance: 0
+secfund_goal: 500
+secfund_balance: 500
 b52rel_goal: 2500
 b52rel_balance: 2500
 b6rel_goal: 4000
-b6rel_balance: 3897
-last_update: "2026/12/01"
+b6rel_balance: 3397
+b6rel_spent: 2633
+last_update: "2026/12/21"
 ---
 
 <h2>Why your $10 matters this month</h2>
@@ -99,6 +102,24 @@ money collects to be worth funding a project, we'll have someone work on it.</p>
 <p>Current projects we want to fund:</p>
 
 <div class="fundwrapper">
+<p><b>Security Handling Fund</b> This fund is intended to support unscheduled releases that contain
+security content. When we get security bugs filed, this money can be drawn
+on to fund pushing out a release containing the fixes, without having to
+wait for fundraising to fund a new release. This is a standing fund, which
+will only been used when needed, and will be refilled first before other projects 
+as contributions allow once it has been used.</p>
+<div class="fundprogress">
+<div><span class="fundprogressbar_current">${{ page.secfund_balance }}</span><br>raised</div>
+<div class="fundprogressbar_wrap">
+<progress class="fundprogressbar" max="{{ page.secfund_goal }}" value="{{ page.secfund_balance }}"></progress>
+<span class="fundprogressbar_percent">{{ page.secfund_balance | times: 100.0 | divided_by: page.secfund_goal | round }}%</span>
+</div>
+<div><span class="fundprogressbar_total">${{ page.secfund_goal }}</span><br>needed</div>
+</div>
+<p><b>This goal is currently funded, thank you!</b></p>
+</div>
+
+<div class="fundwrapper">
 <p>Fund a developer for 50 hours to work on release blockers for Bugzilla 5.2.1, 5.0.4.2, and 5.9.2</p>
 <div class="fundprogress">
 <div><span class="fundprogressbar_current">${{ page.b52rel_balance }}</span><br>raised</div>
@@ -108,7 +129,7 @@ money collects to be worth funding a project, we'll have someone work on it.</p>
 </div>
 <div><span class="fundprogressbar_total">${{ page.b52rel_goal }}</span><br>needed</div>
 </div>
-<p><b>This goal is funded, thank you!</b> A developer has been hired for this, and a lot of work has been done already. You can watch the pull requests on GitHub for progress!</p>
+<p><b>This goal is funded, thank you!</b> This project is almost complete. Bugzilla 5.2.1 and it's companion releases on the other branches will be released very soon! Thanks again for all of your support!</p>
 </div>
 
 <div class="fundwrapper">
@@ -121,7 +142,7 @@ money collects to be worth funding a project, we'll have someone work on it.</p>
 </div>
 <div><span class="fundprogressbar_total">${{ page.b6rel_goal }}</span><br>needed</div>
 </div>
-<p><b>This goal is almost there!</b> This project will commence after the project for Bugzilla 5.2.1 et al completes, if funded.</p>
+<p><b>This goal is almost there!</b> This project has been running in parallel to the project for Bugzilla 5.2.1 et al, even though it hasn't been fully funded yet. The bar above represents the total we've raised towards it so far. We're hoping it'll get fully funded before the project needs it. As of {{ page.last_update }}, we've spent ${{page.b6rel_spent}} of it. If you noticed the amount raised go down recently, we took $500 from this fund to seed the above-mentioned Security Handling Fund, as it had a <a href="https://www.bugzilla.org/blog/2026/11/28/new-world-for-bugzilla/">more urgent need</a>.</p>
 </div>
 
 <p>Future projects proposals are being discussed on the <a href="https://wiki.mozilla.org/Bugzilla:Project_Proposals">Project_Proposals</a> wiki page, and will be decided when we get closer to having Bugzilla 6 released. There is also a possibility that either of the above two will require additional grants to complete.</p>
